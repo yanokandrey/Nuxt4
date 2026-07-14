@@ -1,0 +1,14 @@
+{
+  "name": "nuxt4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4",
+    "nuxt": "^4"
+  }
+}
